@@ -1,0 +1,12 @@
+.\lv_draw_nanovg.o: ..\lvgl\src\draw\nanovg\lv_draw_nanovg.c
+.\lv_draw_nanovg.o: ..\lvgl\src\draw\nanovg\lv_draw_nanovg.h
+.\lv_draw_nanovg.o: ..\lvgl\src\draw\nanovg\../../misc/lv_types.h
+.\lv_draw_nanovg.o: ..\lvgl\src\draw\nanovg\../../misc/../lv_conf_internal.h
+.\lv_draw_nanovg.o: ..\lvgl\src\draw\nanovg\../../misc/../lv_conf_kconfig.h
+.\lv_draw_nanovg.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_draw_nanovg.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

@@ -1,0 +1,13 @@
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\lv_sprintf_builtin.c
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\../../lv_conf_internal.h
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\../../lv_conf_kconfig.h
+.\lv_sprintf_builtin.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\../lv_sprintf.h
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/lv_types.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_sprintf_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_sprintf_builtin.o: ..\lvgl\src\stdlib\builtin\../lv_string.h

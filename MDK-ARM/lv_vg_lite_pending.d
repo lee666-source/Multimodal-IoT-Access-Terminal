@@ -1,0 +1,12 @@
+.\lv_vg_lite_pending.o: ..\lvgl\src\draw\vg_lite\lv_vg_lite_pending.c
+.\lv_vg_lite_pending.o: ..\lvgl\src\draw\vg_lite\lv_vg_lite_pending.h
+.\lv_vg_lite_pending.o: ..\lvgl\src\draw\vg_lite\../../misc/lv_types.h
+.\lv_vg_lite_pending.o: ..\lvgl\src\draw\vg_lite\../../misc/../lv_conf_internal.h
+.\lv_vg_lite_pending.o: ..\lvgl\src\draw\vg_lite\../../misc/../lv_conf_kconfig.h
+.\lv_vg_lite_pending.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_vg_lite_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

@@ -1,0 +1,17 @@
+.\lv_pending.o: ..\lvgl\src\misc\lv_pending.c
+.\lv_pending.o: ..\lvgl\src\misc\lv_pending.h
+.\lv_pending.o: ..\lvgl\src\misc\lv_types.h
+.\lv_pending.o: ..\lvgl\src\misc\../lv_conf_internal.h
+.\lv_pending.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+.\lv_pending.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_pending.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_pending.o: ..\lvgl\src\misc\lv_array.h
+.\lv_pending.o: ..\lvgl\src\misc\lv_assert.h
+.\lv_pending.o: ..\lvgl\src\misc\lv_log.h
+.\lv_pending.o: ..\lvgl\src\misc\../stdlib/lv_mem.h
+.\lv_pending.o: ..\lvgl\src\misc\../stdlib/lv_string.h

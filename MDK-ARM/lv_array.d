@@ -1,0 +1,16 @@
+.\lv_array.o: ..\lvgl\src\misc\lv_array.c
+.\lv_array.o: ..\lvgl\src\misc\lv_array.h
+.\lv_array.o: ..\lvgl\src\misc\lv_types.h
+.\lv_array.o: ..\lvgl\src\misc\../lv_conf_internal.h
+.\lv_array.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+.\lv_array.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_array.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_array.o: ..\lvgl\src\misc\../stdlib/lv_mem.h
+.\lv_array.o: ..\lvgl\src\misc\../stdlib/lv_string.h
+.\lv_array.o: ..\lvgl\src\misc\lv_assert.h
+.\lv_array.o: ..\lvgl\src\misc\lv_log.h

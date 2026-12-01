@@ -1,0 +1,13 @@
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\lv_mem_core_uefi.c
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\../lv_mem.h
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\../../lv_conf_internal.h
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\../../lv_conf_kconfig.h
+.\lv_mem_core_uefi.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\../lv_string.h
+.\lv_mem_core_uefi.o: ..\lvgl\src\stdlib\uefi\../../misc/lv_types.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_mem_core_uefi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

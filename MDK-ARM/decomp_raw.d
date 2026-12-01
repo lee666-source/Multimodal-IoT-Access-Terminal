@@ -1,0 +1,17 @@
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\decomp_raw.c
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../../../lv_conf_internal.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../../../lv_conf_kconfig.h
+.\decomp_raw.o: ../lvgl/examples/porting/../../lv_conf.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../../../stdlib/lv_string.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../../../stdlib/../misc/lv_types.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\decomp_raw.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../../../misc/lv_fs.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\frogfs_priv.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../include/frogfs/frogfs_types.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\../include/frogfs/frogfs.h
+.\decomp_raw.o: ..\lvgl\src\libs\frogfs\src\frogfs_format.h

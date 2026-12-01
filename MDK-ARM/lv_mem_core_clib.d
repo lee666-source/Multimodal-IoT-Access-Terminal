@@ -1,0 +1,13 @@
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\lv_mem_core_clib.c
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\../lv_mem.h
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\../../lv_conf_internal.h
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\../../lv_conf_kconfig.h
+.\lv_mem_core_clib.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\../lv_string.h
+.\lv_mem_core_clib.o: ..\lvgl\src\stdlib\clib\../../misc/lv_types.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_mem_core_clib.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

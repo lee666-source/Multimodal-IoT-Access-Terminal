@@ -1,0 +1,13 @@
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\lv_mem_core_micropython.c
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\../lv_mem.h
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\../../lv_conf_internal.h
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\../../lv_conf_kconfig.h
+.\lv_mem_core_micropython.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\../lv_string.h
+.\lv_mem_core_micropython.o: ..\lvgl\src\stdlib\micropython\../../misc/lv_types.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_mem_core_micropython.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

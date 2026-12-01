@@ -1,0 +1,12 @@
+.\port.o: ..\FreeRtos\portable\RVDS\ARM_CM4F\port.c
+.\port.o: ../FreeRtos/include/FreeRTOS.h
+.\port.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\port.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\port.o: ../FreeRtos/include/FreeRTOSConfig.h
+.\port.o: ../FreeRtos/include/projdefs.h
+.\port.o: ../FreeRtos/include/portable.h
+.\port.o: ../FreeRtos/include/deprecated_definitions.h
+.\port.o: ../FreeRtos/portable/RVDS/ARM_CM4F/portmacro.h
+.\port.o: ../FreeRtos/include/mpu_wrappers.h
+.\port.o: ../FreeRtos/include/task.h
+.\port.o: ../FreeRtos/include/list.h

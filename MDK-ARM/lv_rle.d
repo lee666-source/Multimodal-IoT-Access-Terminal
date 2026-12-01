@@ -1,0 +1,13 @@
+.\lv_rle.o: ..\lvgl\src\libs\rle\lv_rle.c
+.\lv_rle.o: ..\lvgl\src\libs\rle\../../stdlib/lv_string.h
+.\lv_rle.o: ..\lvgl\src\libs\rle\../../stdlib/../lv_conf_internal.h
+.\lv_rle.o: ..\lvgl\src\libs\rle\../../stdlib/../lv_conf_kconfig.h
+.\lv_rle.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_rle.o: ..\lvgl\src\libs\rle\../../stdlib/../misc/lv_types.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_rle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_rle.o: ..\lvgl\src\libs\rle\lv_rle.h

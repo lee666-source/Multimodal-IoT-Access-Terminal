@@ -1,0 +1,12 @@
+.\lv_font_manager_recycle.o: ..\lvgl\src\font\font_manager\lv_font_manager_recycle.c
+.\lv_font_manager_recycle.o: ..\lvgl\src\font\font_manager\lv_font_manager_recycle.h
+.\lv_font_manager_recycle.o: ..\lvgl\src\font\font_manager\../../misc/lv_types.h
+.\lv_font_manager_recycle.o: ..\lvgl\src\font\font_manager\../../misc/../lv_conf_internal.h
+.\lv_font_manager_recycle.o: ..\lvgl\src\font\font_manager\../../misc/../lv_conf_kconfig.h
+.\lv_font_manager_recycle.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_font_manager_recycle.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

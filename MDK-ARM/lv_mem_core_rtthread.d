@@ -1,0 +1,13 @@
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\lv_mem_core_rtthread.c
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\../lv_mem.h
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\../../lv_conf_internal.h
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\../../lv_conf_kconfig.h
+.\lv_mem_core_rtthread.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\../lv_string.h
+.\lv_mem_core_rtthread.o: ..\lvgl\src\stdlib\rtthread\../../misc/lv_types.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_mem_core_rtthread.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h

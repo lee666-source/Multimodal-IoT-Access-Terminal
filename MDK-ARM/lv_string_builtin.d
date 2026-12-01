@@ -1,0 +1,16 @@
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\lv_string_builtin.c
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../lv_conf_internal.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../lv_conf_kconfig.h
+.\lv_string_builtin.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/lv_assert.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/lv_log.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/lv_types.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_string_builtin.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/../stdlib/lv_mem.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/../stdlib/lv_string.h
+.\lv_string_builtin.o: ..\lvgl\src\stdlib\builtin\../../misc/lv_math.h

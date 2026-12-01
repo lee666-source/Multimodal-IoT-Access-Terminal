@@ -1,0 +1,17 @@
+.\lv_rb.o: ..\lvgl\src\misc\lv_rb.c
+.\lv_rb.o: ..\lvgl\src\misc\lv_rb_private.h
+.\lv_rb.o: ..\lvgl\src\misc\lv_rb.h
+.\lv_rb.o: ..\lvgl\src\misc\lv_types.h
+.\lv_rb.o: ..\lvgl\src\misc\../lv_conf_internal.h
+.\lv_rb.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+.\lv_rb.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_rb.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\lv_rb.o: ..\lvgl\src\misc\lv_assert.h
+.\lv_rb.o: ..\lvgl\src\misc\lv_log.h
+.\lv_rb.o: ..\lvgl\src\misc\../stdlib/lv_mem.h
+.\lv_rb.o: ..\lvgl\src\misc\../stdlib/lv_string.h

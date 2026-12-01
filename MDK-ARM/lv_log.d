@@ -1,0 +1,12 @@
+.\lv_log.o: ..\lvgl\src\misc\lv_log.c
+.\lv_log.o: ..\lvgl\src\misc\lv_log.h
+.\lv_log.o: ..\lvgl\src\misc\../lv_conf_internal.h
+.\lv_log.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+.\lv_log.o: ../lvgl/examples/porting/../../lv_conf.h
+.\lv_log.o: ..\lvgl\src\misc\lv_types.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+.\lv_log.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
