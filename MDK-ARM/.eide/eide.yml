@@ -24,6 +24,7 @@ virtualFolder:
       folders: []
     - name: BSP
       files:
+        - path: ../BSP/typedef.h
         - path: ../BSP/touch/touch.c
         - path: ../BSP/LCD/lcd.c
         - path: ../BSP/28byj48/bsp_door.c
@@ -66,6 +67,7 @@ virtualFolder:
                 - path: ../Core/Src/dma.c
                 - path: ../Core/Src/fsmc.c
                 - path: ../Core/Src/spi.c
+                - path: ../Core/Src/tim.c
                 - path: ../Core/Src/usart.c
                 - path: ../Core/Src/stm32f4xx_it.c
                 - path: ../Core/Src/stm32f4xx_hal_msp.c
